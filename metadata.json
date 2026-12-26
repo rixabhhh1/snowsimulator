@@ -1,0 +1,6 @@
+{
+  "name": "Frostpine Plow",
+  "description": "A cozy 3D isometric snow-plowing game set in a stylized mountain town with drift combos, garage upgrades, cheerful orange-scarf townsfolk, and playful procedural sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
